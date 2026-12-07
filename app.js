@@ -1,3 +1,4 @@
+//demo rest
 function ajouterapprenant() {
   const champ = document.getElementById("nom");
   const nom = champ.value.trim();
